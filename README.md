@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Sankaranandh 👋
 
-<!--
-**tnsankaranandh/tnsankaranandh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Principal Engineer at **Contentstack** · 13+ years building SaaS, healthcare and CMS products · Tech Lead & Architect
 
-Here are some ideas to get you started:
+- 🏗️ Led a team of 10+ engineers that built and shipped **40+ marketplace apps** on Node.js, React, MongoDB and AWS
+- 🤖 Building **agentic SDLC workflows with Claude & Cursor**: a QA agent that turns PRDs/TRDs into test cases and Playwright scripts (feature QA cycle **4 days → 5 hours**), plus agents for bug triage, root-cause analysis and fix PRs
+- ✅ Playwright end-to-end automation that cut manual testing by **80%**
+- 🧑‍🏫 Mentored 13 engineers; I enjoy turning messy requirements into simple, maintainable designs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+`Agentic SDLC` `Software Architect` `System Design` `Team technical mentorship`
+
+### Tech
+`Node.js` `Express` `React` `Next.js` `Angular` `Java` `MongoDB` `MySQL` `Redis` `AWS (EC2, Lambda, SQS, SNS, VPC)` `Playwright` `Claude` `Cursor`
+
+### Currently
+Open-sourcing cleaned-up versions of my AI-agent workflows. Watch this space.
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/sankar-tn/) · [LeetCode](https://leetcode.com/u/tnsankaranandh/) · tnsankaranandh@gmail.com
